@@ -11,8 +11,8 @@
 
         <div class="presentacion">
 
-              <img class="lluvia" src="@Url.Content("~/imagenes/lluviamonedas.png")" alt="" aria-hidden="true">
-              <img class="lluvia lluvia-espejo" src="@Url.Content("~/imagenes/lluviamonedas.png")" alt="" aria-hidden="true">
+            <img class="lluvia" src="@Url.Content("~/imagenes/lluviamonedas.png")" alt="" aria-hidden="true">
+            <img class="lluvia lluvia-espejo" src="@Url.Content("~/imagenes/lluviamonedas.png")" alt="" aria-hidden="true">
 
             <!-- Logo y slogan -->
             <div class="logo-hero">
@@ -20,55 +20,60 @@
                      alt="RIK - Convertí el aprendizaje en riqueza">
             </div>
 
-         <!-- Mascota + frase + botón -->
-<div class="hero-escena">
+            <!-- Mascota + frase + botón -->
+            <div class="hero-escena">
 
-    <img class="mascota"
-         src="@Url.Content("~/imagenes/rikLanding.png")"
-         alt="Ricky, la mascota de RIK">
+                <img class="mascota"
+                     src="@Url.Content("~/imagenes/rikLanding.png")"
+                     alt="Ricky, la mascota de RIK">
 
-    <div class="hero-texto">
-        <div class="tarjeta-presentacion">
-            <p>¡Jugá, ganá y dominá tu plata!</p>
+                <div class="hero-texto">
+                    <div class="tarjeta-presentacion">
+                        <p>¡Jugá, ganá y dominá tu plata!</p>
+                    </div>
+
+                    <div class="boton-jugar">
+                        <a class="boton-3d" href="@Url.Action("Index", "Login")">
+                            🎮 Comenzá a jugar
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="boton-jugar">
-            <a class="boton-3d" href="@Url.Action("Index", "Login")">🎮 Comenzá a jugar</a>
-        </div>
-    </div>
-
-</div>
-      
-            <!-- elementos sacados del figma (con cambios para adaptarlos mejor) -->
-          <!-- INFORMACIÓN DE RIK -->
+        <!-- INFORMACIÓN DE RIK -->
         <section class="informacion-rik">
 
-            <!-- Quiénes somos -->
             <div class="tarjeta-info ancla" id="quienes-somos">
+                <h2>¿Quiénes somos?</h2>
                 <p>
-                    Con Ricky, aprender de finanzas es una aventura.
-                    Completá misiones, desbloqueá logros y convertite
-                    en el dueño de tus decisiones.
+                    RIK es una plataforma de educación financiera
+                    que transforma el aprendizaje en una experiencia
+                    interactiva. A través de desafíos,
+                    buscamos que jóvenes aprendan
+                    a tomar decisiones responsables con su dinero.
                 </p>
             </div>
 
-            <!-- Nuestra visión -->
-            <div class="tarjeta-info ancla" id="vision">
-                <p>
-                    Ser la plataforma líder de educación financiera
-                    en Argentina, y de ser posible en Latinoamérica,
-                    ayudando a miles de personas a alcanzar su libertad
-                    y bienestar financiero a través del conocimiento.
-                </p>
-            </div>
-
-            <!-- Nuestra misión -->
             <div class="tarjeta-info ancla" id="nuestra-mision">
+                <h2>Nuestra misión</h2>
                 <p>
-                    Brindar educación financiera accesible y divertida
-                    para que más personas aprendan a administrar su
-                    dinero, tomen mejores decisiones y construyan
-                    un futuro mejor.
+                    Brindar educación financiera accesible, práctica
+                    y divertida, ofreciendo herramientas para aprender
+                    a administrar el dinero, organizar gastos, ahorrar
+                    y planificar el futuro.
+                </p>
+            </div>
+
+            <div class="tarjeta-info ancla" id="vision">
+                <h2>Nuestra visión</h2>
+                <p>
+                    Convertirnos en una plataforma referente de
+                    educación financiera en Argentina y Latinoamérica,
+                    acercando conocimientos y oportunidades de
+                    aprendizaje a cada vez más personas.
                 </p>
             </div>
 
@@ -76,7 +81,46 @@
 
     </section>
 
- <!-- elementos sacados del figma (con cambios para adaptarlos mejor) -->
+    <!-- ¿QUÉ OFRECE RIK? -->
+    <section class="como-funciona">
+
+        <h2>¡Aprender nunca fue tan divertido!</h2>
+
+        <p class="subtitulo-funciona">
+            En RIK, cada desafío es una oportunidad para aprender
+            algo nuevo sobre el mundo de las finanzas.
+        </p>
+
+        <div class="beneficios">
+
+            <div class="beneficio">
+                <h3>🎮 Aprendé jugando</h3>
+                <p>
+                    Incorporá conocimientos financieros a través
+                    de actividades interactivas.
+                </p>
+            </div>
+
+            <div class="beneficio">
+                <h3>🚀 Superá desafíos</h3>
+                <p>
+                    Completá misiones, avanzá de nivel y descubrí
+                    nuevos conceptos a medida que aprendés.
+                </p>
+            </div>
+
+            <div class="beneficio">
+                <h3>🏆 Reconocé tus logros</h3>
+                <p>
+                    Seguí tu progreso, acumulá logros y motiváte
+                    a continuar aprendiendo.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
     <!-- LOGROS Y ESTADÍSTICAS -->
     <section class="estadisticas ancla" id="logros">
 
@@ -115,7 +159,6 @@
 
     </section>
 
-
     <!-- CARRUSEL DE LA PLATAFORMA -->
     <section class="galeria ancla" id="galeria">
 
@@ -129,16 +172,16 @@
                     <img src="@Url.Content("~/imagenes/carrusel1.png")"
                          alt="Pantalla de la plataforma RIK">
                 </div>
-              
+
                 <div class="carousel-item">
                     <img src="@Url.Content("~/imagenes/carrusel4.png")"
                          alt="Logros de RIK">
                 </div>
+
                 <div class="carousel-item">
                     <img src="@Url.Content("~/imagenes/carrusel2.png")"
                          alt="Misiones de RIK">
                 </div>
-
 
                 <div class="carousel-item">
                     <img src="@Url.Content("~/imagenes/carrusel5.png")"
@@ -179,7 +222,6 @@
 
     </section>
 
-
     <!-- CIERRE -->
     <section class="cierre">
 
@@ -196,9 +238,7 @@
 
             <a class="boton-cierre boton-3d boton-3d-verde"
                href="@Url.Action("Index", "Login")">
-
-                Únete a converitr tu aprendizaje en riqueza
-
+                Unite a convertir tu aprendizaje en riqueza
             </a>
 
         </div>
@@ -207,7 +247,7 @@
 
 </main>
 
-<!-- FOOTER (solo en el landing) -->
+<!-- FOOTER -->
 <footer class="pie">
 
     <div class="pie-contenido">

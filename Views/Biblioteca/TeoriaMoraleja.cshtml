@@ -1,35 +1,47 @@
 @{
     ViewData["ClaseBody"] = "fondo-liso";
-    ViewData["ClaseMain"] = "pagina-moraleja";
 }
 
-<h1 class="moraleja-titulo" hidden="@ViewBag.OcultarTeoria">
-    @ViewBag.Titulo
-</h1>
+<div style="padding: 24px 24px 56px">
 
-<div class="moraleja-tarjeta tarjeta-teoria" hidden="@ViewBag.OcultarTeoria">
-    <h2 class="card-title">@ViewBag.TituloTeoria</h2>
-    <p class="card-text">@ViewBag.TextoTeoria</p>
+    <a class="link-volver" href="@Url.Action("Index", "Biblioteca")">← Volver</a>
+
+    <div style="display: flex; flex-direction: column; gap: 20px; width: 887px; max-width: 100%; margin: 0 auto">
+
+        @* TÍTULO DE LA TEORÍA *@
+        <h1 hidden="@ViewBag.OcultarTeoria" style="margin: 0; padding-bottom: 14px; border-bottom: 1px solid #DCE8DF; color: #064D2B; font-family: Poppins; font-size: 38px; font-weight: 700; line-height: 1.15">
+            @ViewBag.Titulo
+        </h1>
+
+        @* 1. TEORÍA *@
+        <div hidden="@ViewBag.OcultarTeoria" style="box-sizing: border-box; width: 100%; min-height: 118px; padding: 12px 40px 16px; background: rgba(7, 139, 88, 0.30); border-radius: 22px">
+            <h2 style="margin: 0 0 6px; color: #064D2B; font-family: Poppins; font-size: 20px; font-weight: 700; line-height: 1.25">@ViewBag.TituloTeoria</h2>
+            <p style="margin: 0; color: black; font-family: Poppins; font-size: 24px; font-weight: 400; word-wrap: break-word">@ViewBag.TextoTeoria</p>
+        </div>
+
+        @* 2. HISTORIA *@
+        <div hidden="@ViewBag.OcultarTeoria" style="box-sizing: border-box; width: 100%; min-height: 118px; padding: 12px 32px 16px; background: rgba(7, 139, 88, 0.30); border-radius: 22px">
+            <h2 style="margin: 0 0 6px; color: #064D2B; font-family: Poppins; font-size: 20px; font-weight: 700; line-height: 1.25">@ViewBag.TituloHistoria</h2>
+            <p style="margin: 0; color: black; font-family: Poppins; font-size: 24px; font-weight: 400; word-wrap: break-word">@ViewBag.Historia</p>
+        </div>
+
+        @* 3. MORALEJA *@
+        <div hidden="@ViewBag.OcultarTeoria" style="box-sizing: border-box; width: 100%; min-height: 118px; padding: 12px 32px 16px; background: rgba(7, 139, 88, 0.30); border-radius: 22px">
+            <h2 style="margin: 0 0 6px; color: #064D2B; font-family: Poppins; font-size: 20px; font-weight: 700; line-height: 1.25">Moraleja</h2>
+            <p style="margin: 0; color: black; font-family: Poppins; font-size: 24px; font-weight: 400; word-wrap: break-word">@ViewBag.Moraleja</p>
+        </div>
+
+        @* 4. BOTÓN *@
+        <a hidden="@ViewBag.OcultarIniciarNivel" href="@ViewBag.UrlIniciarNivel" style="display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; height: 119px; background: #FFD700; border-radius: 22px; color: black; font-family: Poppins; font-size: 64px; font-weight: 400; text-decoration: none">
+            Iniciar Nivel
+        </a>
+
+        <p hidden="@ViewBag.OcultarBloqueado" style="margin: 0; font-family: Poppins; font-size: 18px">
+            Nivel bloqueado. Completá el nivel anterior para desbloquearlo.
+        </p>
+
+        <p hidden="@ViewBag.OcultarNoEncontrada" style="margin: 0; font-family: Poppins; font-size: 18px">
+            No se encontró la teoría seleccionada.
+        </p>
+    </div>
 </div>
-
-<div class="moraleja-tarjeta tarjeta-historia" hidden="@ViewBag.OcultarTeoria">
-    <h2 class="card-title">@ViewBag.TituloHistoria</h2>
-    <p class="card-text">@ViewBag.Historia</p>
-</div>
-
-<div class="moraleja-tarjeta tarjeta-moraleja" hidden="@ViewBag.OcultarTeoria">
-    <h2 class="card-title">Moraleja</h2>
-    <p class="card-text">@ViewBag.Moraleja</p>
-</div>
-
-<a class="juego-boton" href="@ViewBag.UrlIniciarNivel" hidden="@ViewBag.OcultarIniciarNivel">
-    Iniciar nivel
-</a>
-
-<p class="moraleja-aviso" hidden="@ViewBag.OcultarBloqueado">Nivel bloqueado. Completá el nivel anterior para desbloquearlo.</p>
-
-<p class="moraleja-aviso" hidden="@ViewBag.OcultarNoEncontrada">No se encontró la teoría seleccionada.</p>
-
-<a class="link-volver moraleja-volver" href="@Url.Action("Index", "Biblioteca")">
-    Volver
-</a>
