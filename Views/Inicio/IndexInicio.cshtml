@@ -26,35 +26,67 @@
     </div>
 
     <!-- PANELES Y MASCOTA (QUEDAN FIJOS) -->
-    <div class="inicio-pantalla">
+ <div class="inicio-pantalla">
+    <section class="inicio-biblioteca">
+        <div style="width: 313px; height: 157px; position: relative; background: #0A4D28; border-radius: 20px;">
 
-        <section class="inicio-biblioteca">
-            <p>Repasá temas anteriores</p>
-            <a href="@Url.Action("Index", "Biblioteca")">Ir a la biblioteca</a>
-        </section>
+            <div style="width: 313px; height: 33px; position: absolute; left: 0px; top: 27px; text-align: center; color: white; font-size: 20px; font-family: Poppins; font-weight: 400;">
+                Repasá temas anteriores
+            </div>
+
+            <div style="width: 229px; height: 46px; position: absolute; left: 46px; top: 85px; background: #FFEA00; border-radius: 10px;">
+                <a href="@Url.Action("Index", "Biblioteca")" style="width: 229px; height: 46px; display: flex; align-items: center; justify-content: center; text-align: center; color: black; font-size: 20px; font-family: Poppins; font-weight: 400; text-decoration: none;">
+                    Ir a la biblioteca
+                </a>
+            </div>
+
+        </div>
+    </section>
+</div>
 
         <section class="inicio-racha">
-            <img src="~/imagenes/llama.png" alt="Racha" />
-            <p>@ViewBag.Racha</p>
-        </section>
+    <div style="width: 132px; height: 132px; position: relative; background: #0A4D28; border-radius: 20px;">
+
+        <img src="~/imagenes/llama.png" alt="Racha"
+             style="width: 63px; height: 71px; position: absolute; left: 35px; top: 17px;" />
+
+        <p style="width: 132px; position: absolute; left: 0px; top: 85px; text-align: center; color: white; font-size: 24px; font-family: Poppins; font-weight: 400;">
+            @ViewBag.Racha
+        </p>
+
+    </div>
+</section>
 
         <section class="inicio-desempeno">
-            <h2>Desempeño</h2>
-            <div class="inicio-desempeno-tarjeta">
-                <div class="inicio-trofeo">
-                    <img src="~/imagenes/trofeo.png" alt="" />
-                    <p>@ViewBag.CantidadCompletados niveles completados</p>
-                </div>
-                <div class="inicio-trofeo">
-                    <img src="~/imagenes/trofeo.png" alt="" />
-                    <p>Trofeo de amigos</p>
-                </div>
-                <div class="inicio-trofeo">
-                    <img src="~/imagenes/trofeo.png" alt="" />
-                    <p>+90% respuestas acertadas</p>
-                </div>
-            </div>
-        </section>
+    <div style="width: 423px; height: 182px; position: relative; background: #0A4D28; border-radius: 20px;">
+
+        <h2 style="position: absolute; width: 423px; top: 5px; text-align: center; color: white; font-family: Poppins; font-size: 20px;">
+            Desempeño
+        </h2>
+
+        <div class="inicio-trofeo" style="width: 130px; position: absolute; left: 28px; top: 50px; text-align: center;">
+            <img src="~/imagenes/trofeo.png" alt="Trofeo" style="width: 68px; height: 68px;" />
+            <p style="color: white; font-family: Poppins; font-size: 11px;">
+                @ViewBag.CantidadCompletados niveles completados
+            </p>
+        </div>
+
+        <div class="inicio-trofeo" style="width: 95px; position: absolute; left: 158px; top: 37px; text-align: center;">
+            <img src="~/imagenes/trofeo.png" alt="Trofeo" style="width: 68px; height: 68px;" />
+            <p style="color: white; font-family: Poppins; font-size: 11px;">
+                Trofeo de amigos
+            </p>
+        </div>
+
+        <div class="inicio-trofeo" style="width: 94px; position: absolute; left: 291px; top: 37px; text-align: center;">
+            <img src="~/imagenes/trofeo.png" alt="Trofeo" style="width: 68px; height: 68px;" />
+            <p style="color: white; font-family: Poppins; font-size: 11px;">
+                +90% respuestas acertadas
+            </p>
+        </div>
+
+    </div>
+</section>
 
         <div class="inicio-mascota">
             <img src="~/imagenes/rik-Landingprincipal.png" alt="Mascota de RIK" />
