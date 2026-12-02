@@ -278,64 +278,6 @@ html {
     line-height: 1.45;
     text-align: center;
 }
-.rik .estadisticas {
-    width: 92%;
-    max-width: 1100px;
-    margin-top: clamp(32px, 5vw, 64px);
-    margin-right: auto;
-    margin-left: auto;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(14px, 2vw, 28px);
-}
-
-.rik .estadistica {
-    width: auto;
-    margin: 0;
-    padding-top: 22px;
-    padding-right: 22px;
-    padding-bottom: 24px;
-    padding-left: 22px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-    background-color: #07512F;
-    border-radius: 12px;
-    color: #FFFFFF;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-}
-
-.rik .icono-estadistica {
-    width: 44px;
-    height: 44px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #FFE500;
-    border-radius: 10px;
-    font-size: 22px;
-    line-height: 1;
-}
-
-.rik .estadistica h2 {
-    margin: 0 0 4px;
-    font-size: clamp(32px, 4vw, 44px);
-    font-weight: 700;
-    line-height: 1.05;
-    color: #FFE500;
-}
-
-.rik .estadistica p {
-    margin: 0;
-    max-width: 270px;
-    font-size: 15px;
-    font-weight: 400;
-    line-height: 1.5;
-    color: #FFFFFF;
-}
-
 .rik .galeria {
     width: 100%;
     padding-top: clamp(32px, 5vw, 64px);
@@ -482,36 +424,6 @@ html {
     margin-bottom: 30px;
 }
 
-
-.rik .beneficios {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
-}
-
-
-.rik .beneficio {
-    background-color: #07512F;
-    border: 2px solid #FFE500;
-    border-radius: 15px;
-    padding: 25px;
-    color: #FFFFFF;
-    text-align: center;
-}
-
-
-.rik .beneficio h3 {
-    color: #FFE500;
-    font-size: 21px;
-    font-weight: bold;
-    margin-bottom: 15px;
-}
-
-
-.rik .beneficio p {
-    font-size: 16px;
-    color: #FFFFFF;
-}
 
 
 
