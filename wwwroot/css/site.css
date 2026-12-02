@@ -65,6 +65,7 @@ html {
 }
 
 .rik .portada {
+    position: relative;
     width: 100%;
     padding-top: 0;
     padding-right: 0;
@@ -402,33 +403,75 @@ html {
 
 
 .rik .como-funciona {
-    width: 90%;
+    width: 96%;
     max-width: 1100px;
     margin: 60px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
     text-align: center;
 }
 
-
-
 .rik .como-funciona h2 {
+    width: 100%;
+    margin-bottom: 0;
     color: #FFE500;
     font-size: 32px;
     font-weight: bold;
-    margin-bottom: 15px;
 }
-
 
 .rik .subtitulo-funciona {
+    width: 100%;
+    margin-bottom: 14px;
     color: #FFFFFF;
     font-size: 17px;
-    margin-bottom: 30px;
 }
 
+.rik .estadisticas {
+    width: 96%;
+    max-width: 1127px;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
 
+@media (max-width: 1024px) {
+    .rik .como-funciona > div,
+    .rik .estadisticas > div {
+        zoom: .8;
+    }
 
+    .rik .carousel-item img {
+        height: 57vw;
+        min-height: 0;
+    }
+
+    .rik .tarjeta-info {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    .rik .tarjeta-info h2 {
+        font-size: 24px;
+    }
+
+    .rik .tarjeta-info p {
+        font-size: 14px;
+    }
+}
 
 @media (max-width: 900px) {
+    .rik .como-funciona > div,
+    .rik .estadisticas > div {
+        zoom: .85;
+    }
+
     .rik .presentacion {
+        position: relative;
         grid-template-columns: minmax(0, 1fr);
         grid-template-rows: auto auto;
         grid-template-areas:
@@ -442,16 +485,27 @@ html {
     }
 
     .rik .hero-escena {
-        width: 70vw;
+        width: 100%;
         min-width: 0;
-        max-width: 460px;
+        display: flex;
+        align-items: center;
         justify-self: center;
+        gap: 16px;
+    }
+
+    .rik .mascota {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .rik .hero-texto {
+        position: static;
+        flex: none;
     }
 }
 
 @media (max-width: 700px) {
     .rik .presentacion {
-        min-height: 0;
         justify-items: center;
         text-align: center;
     }
@@ -462,23 +516,25 @@ html {
     }
 
     .rik .hero-escena {
-        width: 100%;
-        max-width: none;
-        display: flex;
         flex-direction: column;
-        align-items: center;
+        gap: 0;
     }
 
     .rik .mascota {
+        flex: none;
         width: 80%;
         max-width: 340px;
     }
 
     .rik .hero-texto {
-        position: static;
         order: -1;
+        max-width: 100%;
         align-items: center;
         margin-bottom: 16px;
+    }
+
+    .rik .tarjeta-presentacion {
+        max-width: 100%;
     }
 
     .rik .tarjeta-presentacion p {
@@ -487,8 +543,14 @@ html {
     }
 
     .rik .lluvia {
-        max-width: 60%;
+        top: 46%;
+        height: 50%;
+        max-width: 36%;
         opacity: 0.8;
+    }
+
+    .rik .lluvia-espejo {
+        top: auto;
     }
 
     .rik .caja-cierre {
@@ -895,8 +957,7 @@ html {
 }
 
 .inicio-biblioteca,
-.inicio-racha,
-.inicio-desempeno-tarjeta {
+.inicio-racha {
     background: #0A4D28;
     border-radius: 20px;
     color: #ffffff;
@@ -987,17 +1048,6 @@ html {
     color: #000000;
     font-size: clamp(20px, 2vw, 28px);
     font-weight: 500;
-}
-
-.inicio-desempeno-tarjeta {
-    display: flex;
-    justify-content: space-around;
-    align-items: flex-start;
-    gap: 8px;
-    padding-top: 16px;
-    padding-right: 18px;
-    padding-bottom: 16px;
-    padding-left: 18px;
 }
 
 .inicio-trofeo {
@@ -2017,11 +2067,6 @@ html {
     color: #064D2B;
 }
 
-@keyframes liga-entrar {
-    from { opacity: 0; transform: translateY(10px); }
-    to   { opacity: 1; transform: none; }
-}
-
 .pagina-liga .ranking-global {
     grid-area: tglobal;
     align-self: start;
@@ -2757,7 +2802,6 @@ html {
 @media (max-width: 700px) {
 
     .rik .informacion-rik,
-    .rik .estadisticas,
     .unirse-formularios {
         grid-template-columns: minmax(0, 1fr);
     }
